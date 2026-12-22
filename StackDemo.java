@@ -5,6 +5,7 @@ public class StackDemo {
         Stack<String> stack = new Stack<>();
         stack.push("Undo");
         stack.push("Redo");
-        System.out.println("Top element: " + stack.peek());
+        System.out.println("Popped: " + stack.pop());
+        System.out.println("Remaining top: " + stack.peek());
     }
 }
